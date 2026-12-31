@@ -1,29 +1,24 @@
-# Yandile Ngubane · CV-aligned career portfolio (6 November 2026)
+# Yandile Ngubane — Portfolio refresh (2027)
+Static GitHub Pages site modernised from the original portfolio, current repository and November 2026 professional CV. The existing public-profile editorial policy is retained: lead with data engineering and governance, keep the founder initiative secondary, and omit the excluded employer and related role from all public pages. The degree remains expected May 2027.
 
-## What this is
-This package updates the original navy/cyan/glass-style website. The appearance, portrait, layout, existing artwork, scripts and core visual identity are preserved. It corrects professional dates, job status, degree title, career focus, tools and projects to align with the supplied 2026 CV.
+## Preview
+Open `index.html` or run `python3 -m http.server 8000` from this folder. Visit http://localhost:8000.
 
-## Editorial policy
-- Lead: data engineering, Ab Initio, Ataccama, data quality, data governance and BI.
-- Current role: Data Governance & Engineering Trainee (Ab Initio), November 2025–Present, remote, South Africa.
-- Do not fabricate a former employer or re-label past employment as freelance. The employer the owner requested excluded is **omitted from all pages, metadata and this archive**.
-- Certifications: list the 8 Ab Initio titles as supplied; Ataccama is listed at platform level because the supplied CV does not specify individual certificate names.
-- Education: Bachelor of Computing (Data Science & Business Intelligence), expected May 2027 (not described as already awarded).
-- GOEDTYM / YAWESA: one low-emphasis paragraph below the project grid and an entry in the on-site résumé, accurately described as pre-launch. The CV itself was **not bundled**, as it contains an employment entry the owner asked to keep off the site.
-- Primary source for this iteration: supplied `Yandile_Ngubane_CV_2026_v4.pdf`. The 2 extra academic projects and institution name come from the existing website.
+## Deploy on the existing repository
+1. Back up current repository and confirm its live branch / Pages source folder and any changes since 5 November 2026.
+2. Create a preview branch, then replace the published site's HTML, CSS, JS, and assets with this package's **contents**, not its enclosing folder. Preserve unrelated repository configuration and compare changes before merging. The site needs no dependencies, backend, or build step.
+3. The replacement does not use an obsolete database screenshot. The prior asset can be removed from the published tree; review historical commits as appropriate.
+4. Verify the GitHub Pages address and all links before making the preview branch live. This build targets `https://natidaschoolboy.github.io/yandilengubane/`. If the custom domain `www.yandilengubane.com` is genuinely configured, update every canonical URL, Open Graph image and page URL, structured data URL, sitemap and robots sitemap reference consistently before deployment.
+5. Review the bio, career dates/current status, CV and two new perspective articles. These are editorial drafts written for your approval, not claims of existing publications.
+6. After merging, verify the live URL, mobile layout, and Search Console ownership. The original Google verification HTML remains untouched. Submit the sitemap using the real verified URL. GitHub Pages project sites may need robots directives at the host root rather than under the project folder.
+7. Request indexing from Search Console if desired. Metadata and structured data support discovery but do not guarantee rankings or AI citations.
 
-## Publish with GitHub Pages
-1. Back up your live repository, then upload the **contents of this ZIP** to its publishing root (do not nest the files in an extra folder).
-2. Before publishing, verify the actual public base URL. The current code uses `https://natidaschoolboy.github.io/yandilengubane/`, retained from the prior sitemap. If different, replace that prefix in `index.html`, `resume/index.html`, `sitemap.xml` and `robots.txt` and all absolute social image URLs.
-3. Preserve existing Google verification HTML. Verify GitHub Pages build and HTTPS, test on phone and desktop, and submit the sitemap in Google Search Console.
-4. Review the visible phone and email addresses before publishing. The website is static; changes are **not live** until you deploy.
+## Modules
+- Homepage: recruiter-first professional identity, skills, experience, filtered work and founder feature.
+- Work: original public project imagery and notes, including appropriately credited SignSpeak AI research.
+- Resume: updated public CV with printable layout.
+- Media: short biography, portrait download, topics, media contact and copy action.
+- Insights: two original editorial draft articles for approval.
+- Fonts are bundled locally under their SIL Open Font Licences.
 
-## SEO, AEO and AI discoverability
-- Descriptive title/meta descriptions, canonical, Open Graph + social image and correct robots/sitemap.
-- Visible, text-based job responsibilities, qualification status, accurate FAQ and specific project evidence.
-- Person, WebSite and ProfilePage JSON-LD matching the visible page, including current role (not an alumnus) and updated 2026-11-06 profile date.
-- No structured-data claims about unverified job history, salaries, customer counts or production scale.
-- No guarantee of indexing, ranking or AI search citations.
-
-## Local preview
-From the extracted site folder: `python3 -m http.server 8000` then visit `http://localhost:8000`.
+Public personal phone and student email were omitted in favour of professional email/LinkedIn. No analytics or tracking scripts are installed.

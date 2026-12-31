@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
- <url><loc>https://natidaschoolboy.github.io/yandilengubane/</loc><lastmod>2026-11-06</lastmod></url>
- <url><loc>https://natidaschoolboy.github.io/yandilengubane/resume/</loc><lastmod>2026-11-06</lastmod></url>
+  <url><loc>https://natidaschoolboy.github.io/yandilengubane/</loc></url>
+  <url><loc>https://natidaschoolboy.github.io/yandilengubane/work/</loc></url>
+  <url><loc>https://natidaschoolboy.github.io/yandilengubane/resume/</loc></url>
+  <url><loc>https://natidaschoolboy.github.io/yandilengubane/media/</loc></url>
+  <url><loc>https://natidaschoolboy.github.io/yandilengubane/insights/</loc></url>
+  <url><loc>https://natidaschoolboy.github.io/yandilengubane/insights/data-quality/</loc></url>
+  <url><loc>https://natidaschoolboy.github.io/yandilengubane/insights/connected-systems/</loc></url>
 </urlset>
